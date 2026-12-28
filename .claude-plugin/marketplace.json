@@ -1,0 +1,15 @@
+{
+  "name": "antislop-combination",
+  "owner": { "name": "GlitchWorlds", "url": "https://github.com/GlitchWorlds" },
+  "metadata": {
+    "description": "Antislop Combination: one merged anti-slop agent skill for unslopping, reviewing and building web UIs and dashboards."
+  },
+  "plugins": [
+    {
+      "name": "antislop-combination",
+      "source": "./",
+      "description": "Combined anti-slop design skill merging antislop, unslopping-ui-ux, dashboard-design, no-slop-ui and Impeccable practices: review, unslop and build modes with a Delivery Gate.",
+      "version": "1.0.0"
+    }
+  ]
+}

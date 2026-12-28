@@ -1,0 +1,16 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Node / Python caches (scripts themselves are stdlib-only)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Local agent / test output
+.skills-test/
+*.log
