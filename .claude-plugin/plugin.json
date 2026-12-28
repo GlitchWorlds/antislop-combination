@@ -1,6 +1,7 @@
 {
-  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "antislop-combination",
+  "displayName": "Antislop Combination",
   "version": "1.0.0",
   "description": "One merged anti-slop agent skill for unslopping, critiquing and building web UIs and dashboards. Merges antislop, unslopping-ui-ux, dashboard-design, no-slop-ui and Impeccable practices into review, unslop and build modes with a Delivery Gate.",
   "author": { "name": "GlitchWorlds", "url": "https://github.com/GlitchWorlds" },
