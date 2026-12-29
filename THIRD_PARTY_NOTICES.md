@@ -2,6 +2,8 @@
 
 Antislop Combination is an original synthesis that adapts rules, workflows and reference material, and copies two scripts, from the open-source projects below. Each upstream license is reproduced in `licenses/` and applies to the material derived from that project. The repository's own work is MIT licensed (see `LICENSE`).
 
+File paths in this notice are relative to the skill package folder (`skills/antislop-combination/` in the repository). `THIRD_PARTY_NOTICES.md`, `LICENSE` and `licenses/` sit inside that folder so installed and manually copied skills keep the license notices; byte-identical copies live in the repository root for GitHub discovery.
+
 ## Sources
 
 ### 1. anti-slop
@@ -13,13 +15,13 @@ Antislop Combination is an original synthesis that adapts rules, workflows and r
 
 Adapted into:
 
-- `skills/antislop-combination/SKILL.md`: purpose filter, hard rules, Design Read and dials, Delivery Gate structure, "draft without direction", reporting discipline.
-- `skills/antislop-combination/references/slop-catalog.md`: pattern catalog, tells and purpose tests; "not slop" cautions.
-- `skills/antislop-combination/references/design-direction.md`: brief-wins rules, liveliness toolkit, direction conflict protocol.
-- `skills/antislop-combination/references/unslop-playbook.md`: app and dashboard slop tells (from `antislop-ui`).
-- `skills/antislop-combination/references/states-accessibility.md`: accessibility, semantics, responsive and motion rules (from `antislop`, `antislop-human`, `antislop-layoutmobile`).
-- `skills/antislop-combination/references/copy-and-code.md`: copy rules and comment hygiene (from `antislop`, `antislop-copywriting`, `antislop-code`).
-- `skills/antislop-combination/references/verification.md`: click-through evidence and hard-gate checks.
+- `SKILL.md`: purpose filter, hard rules, Design Read and dials, Delivery Gate structure, "draft without direction", reporting discipline.
+- `references/slop-catalog.md`: pattern catalog, tells and purpose tests; "not slop" cautions.
+- `references/design-direction.md`: brief-wins rules, liveliness toolkit, direction conflict protocol.
+- `references/unslop-playbook.md`: app and dashboard slop tells (from `antislop-ui`).
+- `references/states-accessibility.md`: accessibility, semantics, responsive and motion rules (from `antislop`, `antislop-human`, `antislop-layoutmobile`).
+- `references/copy-and-code.md`: copy rules and comment hygiene (from `antislop`, `antislop-copywriting`, `antislop-code`).
+- `references/verification.md`: click-through evidence and hard-gate checks.
 
 ### 2. unslopping-ui-ux
 
@@ -30,11 +32,11 @@ Adapted into:
 
 Adapted or copied into:
 
-- `skills/antislop-combination/scripts/scan.py`: copied verbatim from `scripts/scan.py`.
-- `skills/antislop-combination/scripts/measure-layout.js`: copied verbatim from `scripts/measure-layout.js`.
-- `skills/antislop-combination/references/unslop-playbook.md`: rules 1 to 66 (tables reproduced and lightly edited for formatting), workflow, common mistakes.
-- `skills/antislop-combination/references/slop-catalog.md`: delete rules and dashboard smells.
-- `skills/antislop-combination/references/states-accessibility.md`: states, forms, access and motion rules.
+- `scripts/scan.py`: copied verbatim from the upstream repository's `scripts/scan.py`.
+- `scripts/measure-layout.js`: copied verbatim from the upstream repository's `scripts/measure-layout.js`.
+- `references/unslop-playbook.md`: rules 1 to 66 (tables reproduced and lightly edited for formatting), workflow, common mistakes.
+- `references/slop-catalog.md`: delete rules and dashboard smells.
+- `references/states-accessibility.md`: states, forms, access and motion rules.
 
 ### 3. dashboard-design-skill
 
@@ -45,11 +47,11 @@ Adapted or copied into:
 
 Adapted into:
 
-- `skills/antislop-combination/references/dashboard.md`: one-question method, leading words, build/redesign steps, critique order, global rules, layout, tokens, component specs, ten playbooks, eight layouts, motion. Condensed, reorganized and reconciled with operational UI defaults (radius, surfaces, motion restraint).
-- `skills/antislop-combination/references/dataviz.md`: encoding ladder, color rules, scales, heatmaps, bullet graphs, sparklines, context, accessibility and Few's thirteen mistakes (from `references/perception.md` and `components.md`).
-- `skills/antislop-combination/references/verification.md`: known totals, words audit, salience test, screenshot protocol, consistency checks, smell list and Tailwind v4 notes (from `references/qa.md` and `layout.md`).
-- `skills/antislop-combination/SKILL.md`: dashboard Build protocol and dashboard Delivery Gate checks.
-- `skills/antislop-combination/references/slop-catalog.md`: dashboard smell rows.
+- `references/dashboard.md`: one-question method, leading words, build/redesign steps, critique order, global rules, layout, tokens, component specs, ten playbooks, eight layouts, motion. Condensed, reorganized and reconciled with operational UI defaults (radius, surfaces, motion restraint).
+- `references/dataviz.md`: encoding ladder, color rules, scales, heatmaps, bullet graphs, sparklines, context, accessibility and Few's thirteen mistakes (from upstream `perception.md` and `components.md`).
+- `references/verification.md`: known totals, words audit, salience test, screenshot protocol, consistency checks, smell list and Tailwind v4 notes (from upstream `qa.md` and `layout.md`).
+- `SKILL.md`: dashboard Build protocol and dashboard Delivery Gate checks.
+- `references/slop-catalog.md`: dashboard smell rows.
 
 ### 4. no-slop-ui
 
@@ -60,11 +62,11 @@ Adapted into:
 
 Adapted into:
 
-- `skills/antislop-combination/SKILL.md`: activation boundaries, review read-only posture, one-question ambiguity rule, fallback defaults.
-- `skills/antislop-combination/references/unslop-playbook.md`: operational UI defaults and banned patterns.
-- `skills/antislop-combination/references/slop-catalog.md`: banned patterns and review posture.
-- `skills/antislop-combination/references/critique-audit.md`: review checklist, PASS / REVISE / ESCALATE verdicts.
-- `skills/antislop-combination/references/design-direction.md`: product fit, stack posture.
+- `SKILL.md`: activation boundaries, review read-only posture, one-question ambiguity rule, fallback defaults.
+- `references/unslop-playbook.md`: operational UI defaults and banned patterns.
+- `references/slop-catalog.md`: banned patterns and review posture.
+- `references/critique-audit.md`: review checklist, PASS / REVISE / ESCALATE verdicts.
+- `references/design-direction.md`: product fit, stack posture.
 
 ### 5. Impeccable
 
@@ -75,8 +77,8 @@ Adapted into:
 
 Adapted into:
 
-- `skills/antislop-combination/references/design-direction.md`: surface modes (Persuade / Operate / Read / Experience), refinement vs redesign principles, brief-wins posture.
-- `skills/antislop-combination/references/critique-audit.md`: critique method, design specificity verdict, severity P0 to P3, cognitive-load assessment, ten Nielsen heuristics and scoring anchors, scoring bands, report structure.
+- `references/design-direction.md`: surface modes (Persuade / Operate / Read / Experience), refinement vs redesign principles, brief-wins posture.
+- `references/critique-audit.md`: critique method, design specificity verdict, severity P0 to P3, cognitive-load assessment, ten Nielsen heuristics and scoring anchors, scoring bands, report structure.
 
 ## Not bundled
 

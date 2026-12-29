@@ -99,4 +99,4 @@ for (const user of users) {
 
 ---
 
-Adapted from `miqdadbadjuber/anti-slop` (R-02 copy rule, antislop-copywriting patterns, antislop-code, MIT), `rey-molina/unslopping-ui-ux` (copy rules 9, 24, 66, MIT), `LeoStehlik/no-slop-ui` (copy checklist, MIT), and `abdiraimov-otabek/dashboard-design-skill` ("Words that remain", MIT). See repository `THIRD_PARTY_NOTICES.md`.
+Adapted from `miqdadbadjuber/anti-slop` (R-02 copy rule, antislop-copywriting patterns, antislop-code, MIT), `rey-molina/unslopping-ui-ux` (copy rules 9, 24, 66, MIT), `LeoStehlik/no-slop-ui` (copy checklist, MIT), and `abdiraimov-otabek/dashboard-design-skill` ("Words that remain", MIT). See `THIRD_PARTY_NOTICES.md` alongside this skill.

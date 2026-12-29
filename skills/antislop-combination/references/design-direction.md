@@ -94,4 +94,4 @@ Before building, confirm:
 
 ---
 
-Adapted from `miqdadbadjuber/anti-slop` (core filter, liveliness toolkit, R-37, MIT), `pbakaus/impeccable` (surface modes, refinement vs redesign, Apache-2.0, condensed and rewritten), and `LeoStehlik/no-slop-ui` (product fit and ambiguity rules, MIT). See repository `THIRD_PARTY_NOTICES.md`.
+Adapted from `miqdadbadjuber/anti-slop` (core filter, liveliness toolkit, R-37, MIT), `pbakaus/impeccable` (surface modes, refinement vs redesign, Apache-2.0, condensed and rewritten), and `LeoStehlik/no-slop-ui` (product fit and ambiguity rules, MIT). See `THIRD_PARTY_NOTICES.md` alongside this skill.

@@ -149,4 +149,4 @@ Do not flag these without a product reason. A house rule can still prefer otherw
 
 ---
 
-Adapted from `miqdadbadjuber/anti-slop` (catalog and purpose filter, MIT), `LeoStehlik/no-slop-ui` (banned patterns, MIT), `rey-molina/unslopping-ui-ux` (delete rules, MIT), and `abdiraimov-otabek/dashboard-design-skill` (dashboard smells, MIT). See repository `THIRD_PARTY_NOTICES.md`.
+Adapted from `miqdadbadjuber/anti-slop` (catalog and purpose filter, MIT), `LeoStehlik/no-slop-ui` (banned patterns, MIT), `rey-molina/unslopping-ui-ux` (delete rules, MIT), and `abdiraimov-otabek/dashboard-design-skill` (dashboard smells, MIT). See `THIRD_PARTY_NOTICES.md` alongside this skill.

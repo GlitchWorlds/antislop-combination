@@ -157,4 +157,4 @@ Rules for numbers and deltas:
 
 ---
 
-Distilled from `abdiraimov-otabek/dashboard-design-skill` references `perception.md` and `components.md` (MIT), which summarize Stephen Few, Edward Tufte, Cole Nussbaumer Knaflic, Cleveland & McGill, Lisa Charlotte Muth and WCAG, with additional general data-visualization practice. See repository `THIRD_PARTY_NOTICES.md`.
+Distilled from `abdiraimov-otabek/dashboard-design-skill` references `perception.md` and `components.md` (MIT), which summarize Stephen Few, Edward Tufte, Cole Nussbaumer Knaflic, Cleveland & McGill, Lisa Charlotte Muth and WCAG, with additional general data-visualization practice. See `THIRD_PARTY_NOTICES.md` alongside this skill.

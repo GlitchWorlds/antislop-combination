@@ -57,7 +57,7 @@ Copy `skills/antislop-combination/` into your agent's global skills directory:
 - Claude Code: `~/.claude/skills/antislop-combination/`
 - Project-level: `.agents/skills/`, `.opencode/skills/` or `.claude/skills/` inside the project
 
-Verify the folder contains `SKILL.md`, `references/` and `scripts/`.
+Verify the folder contains `SKILL.md`, `references/`, `scripts/`, `LICENSE`, `THIRD_PARTY_NOTICES.md` and `licenses/`.
 
 ## Usage
 
@@ -86,6 +86,9 @@ The skill routes itself into one of three modes:
 ```text
 skills/antislop-combination/
 ├── SKILL.md                          # entry point: modes, workflow, Delivery Gate, routing
+├── LICENSE                           # MIT license for this repository's own work
+├── THIRD_PARTY_NOTICES.md            # source, license and file-level attribution
+├── licenses/                         # upstream MIT and Apache-2.0 texts, Impeccable NOTICE
 ├── references/
 │   ├── unslop-playbook.md            # 66 rules, operational defaults, app/dashboard tells, mistakes
 │   ├── slop-catalog.md               # AI slop patterns, tells, fixes, "not slop" cautions
@@ -96,10 +99,9 @@ skills/antislop-combination/
 │   ├── copy-and-code.md              # UI copy rules, copy slop, code comment hygiene, source discipline
 │   ├── critique-audit.md             # cognitive load, 10 heuristics, P0 to P3, review checklist, report format
 │   └── verification.md               # click-through, known totals, words audit, salience, screenshots, Gate
-├── scripts/
-│   ├── scan.py                       # stdlib Python static hints for decoration and scale sprawl
-│   └── measure-layout.js             # read-only browser snippet: gaps, radii, alignment, overflow
-└── (license notices live in repo root: THIRD_PARTY_NOTICES.md, licenses/)
+└── scripts/
+    ├── scan.py                       # stdlib Python static hints for decoration and scale sprawl
+    └── measure-layout.js             # read-only browser snippet: gaps, radii, alignment, overflow
 ```
 
 ## Scripts
@@ -134,11 +136,12 @@ These are not bundled:
 
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable): full design-director CLI and deterministic detector (`npx impeccable install`). Great alongside this skill if you want its command set and browser overlay.
 - [datavizlouis/viz-inspector](https://github.com/datavizlouis/viz-inspector): data-viz inspection skill for BI dashboards (no license, review terms before use).
+- [gustavo-henriq/antislop-ui-ux-skill](https://github.com/gustavo-henriq/antislop-ui-ux-skill): wireframe-first unslop skill for Claude Code, Codex and OpenCode (all rights reserved; linked for reference only, do not copy without permission).
 - [abdiraimov-otabek/dashboard-design-skill](https://github.com/abdiraimov-otabek/dashboard-design-skill): includes ten playbooks' full references, React/Tailwind snippets and SwiftUI notes beyond what is summarized here.
 - [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop): full multi-skill system with CLI, pixel QA scripts and settings.
 
 ## Credits and license
 
-This repository is an original synthesis with adapted rules and copied scripts from the MIT and Apache-2.0 projects listed above. Full attribution, file-level mapping and license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [`licenses/`](licenses/).
+This repository is an original synthesis with adapted rules and copied scripts from the MIT and Apache-2.0 projects listed above. Full attribution, file-level mapping and license texts are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [`licenses/`](licenses/). The same notice, license and license texts also ship inside [`skills/antislop-combination/`](skills/antislop-combination/) so installed and manually copied skills retain them; the root copies are byte-identical.
 
 New work in this repository is [MIT licensed](LICENSE).

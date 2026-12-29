@@ -36,7 +36,7 @@ A pretty screen with two answers to one question is not good. A screen that is h
 
 - **Color follows the entity**: one hue for people or traffic, one for money; a warm hue only for a problem; red only for a bad change on a meaningful base; intensity grows toward the problem, never toward "good". Unselected tiles, previous periods and secondary series are grey. Red and green never carry meaning alone.
 - **Context**: every headline number answers "compared to what?" with one baseline: previous period (same elapsed time), target, normal range or history.
-- **Numbers**: tabular figures, right-aligned in columns; as precise as the decision needs (5.2M on a card, exact in the tooltip); compact values truncate, never round up ($999,999 is $999.9K, not $1M); compact on axes (1k, $4k); `<0.1%` below 0.1%; an em dash or "no data" marker (`n/a`) for no data, never a fake $0 or 0%.
+- **Numbers**: tabular figures, right-aligned in columns; as precise as the decision needs (5.2M on a card, exact in the tooltip); compact values truncate, never round up ($999,999 is $999.9K, not $1M); compact on axes (1k, $4k); `<0.1%` below 0.1%; a plain "No data" or `n/a` marker for no data (not an em dash), never a fake $0 or 0%.
 - **Comparison**: previous period is a grey or dashed line; an unfinished period is drawn dashed. A base under about 5 reads "was 1" in grey, never a red -100%. Deltas are colored by meaning: lower-is-better metrics (cost, CPL, churn) flip green and red; neutral ones (spend, volume) stay grey.
 - **Say it once**: a number shown twice agrees, and appears once as a claim.
 - **Attention lives on the data**: the problem is flagged where it appears (a warm heatmap cell, a red chip) with its action beside it, not restated in a sentence elsewhere.
@@ -212,7 +212,7 @@ Every movement on a dashboard does one of three jobs. Anything else is decoratio
 
 Corollaries: the first glance never waits (numbers final on load, no count-up, no bars growing from zero, no chart draw-in); still until something changes (nothing loops or shimmers on a settled screen except a true live dot); morph, don't redraw on filter/range change; reduced motion turns every movement into instant or a short opacity fade.
 
-Timing: hover/selected/legend 120 to 150ms ease-out; tooltip 100ms fade; headline value on scrub swaps instantly; changed number roll 300 to 500ms ease-out; chart morph 300 to 450ms ease-in-out; status icon shape 180 to 240ms; panel/drawer 240 to 320ms `cubic-bezier(.2,.8,.2,1)`; bulk bar 180 to 220ms; new row tint 1.2 to 1.5s linear fade. No spring overshoot or bounce on data.
+Timing: hover/selected/legend 120 to 150ms ease-out; tooltip 100ms fade; headline value on scrub swaps instantly; changed number roll 300 to 500ms ease-out; chart morph 300 to 450ms ease-in-out; status icon shape 180 to 240ms; panel/drawer 240 to 300ms `cubic-bezier(.2,.8,.2,1)`; bulk bar 180 to 220ms; new row tint 1.2 to 1.5s linear fade. Controls follow the 100 to 300ms budget in `states-accessibility.md`; the data transitions and one-shot row tint here are its documented dashboard exception. No spring overshoot or bounce on data.
 
 Skip by default: count-ups on load, bars growing in, looping pulses, shuffling rows under the pointer, decorative chart animations, entrance animations on every card. On operational screens, restraint wins.
 
@@ -222,4 +222,4 @@ The full QA smell table lives in `verification.md`. The most common: sentence un
 
 ---
 
-Adapted from `abdiraimov-otabek/dashboard-design-skill` (SKILL.md and references: layout, tokens, components, playbooks, layout ideas, perception, motion, QA; MIT), with operational radius/surface defaults reconciled with `LeoStehlik/no-slop-ui` and `rey-molina/unslopping-ui-ux` (MIT). See repository `THIRD_PARTY_NOTICES.md`.
+Adapted from `abdiraimov-otabek/dashboard-design-skill` (SKILL.md and references: layout, tokens, components, playbooks, layout ideas, perception, motion, QA; MIT), with operational radius/surface defaults reconciled with `LeoStehlik/no-slop-ui` and `rey-molina/unslopping-ui-ux` (MIT). See `THIRD_PARTY_NOTICES.md` alongside this skill.

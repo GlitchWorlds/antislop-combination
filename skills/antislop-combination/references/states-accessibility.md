@@ -63,8 +63,9 @@ Global state rules:
 - Motion answers a question (where from, where to, did it work) or shows a state change; otherwise omit.
 - `prefers-reduced-motion: reduce` makes every non-essential movement instant or a short opacity fade. Nothing the reader needs is carried by motion alone.
 - Nothing auto-plays in a loop; anything moving longer than 5 seconds needs a pause control.
-- Transitions on operational controls: 100 to 300ms, prefer `transform`/`opacity`, ease-out, no bounce/spring overshoot on data.
-- Press feedback: subtle `:active` scale (~97%) is acceptable; no hover transforms on nav/cards.
+- Operational control transitions: 100 to 300ms, ease-out. Hover, focus, press and selection color/opacity changes stay within 100 to 200ms; menus, popovers and panels may take up to 300ms. No bounce or spring overshoot on data.
+- Transform feedback stays within the refine rules (`unslop-playbook.md` rules 25 to 34 and 56 to 58). On operational controls the common cases are a menu growing from its trigger (97% to 100%, rule 26), a selection indicator sliding between tabs (rule 27), `:active` press feedback scaling to about 97% (rule 56), and one short error shake (rule 30). No hover lifts, slides, scales or parallax on nav or cards.
+- Dashboard data transitions are the one exception to the control budget: changed numbers and chart morphs run up to 500ms and a new-row tint is a one-shot fade up to 1.5s (see `dashboard.md` motion). Nothing loops or blocks input, and reduced motion turns all of it off.
 
 ## Responsive and mobile
 
@@ -110,4 +111,4 @@ Before claiming accessible:
 
 ---
 
-Adapted from `miqdadbadjuber/anti-slop` (antislop core/antislop-human/antislop-layoutmobile rules, MIT), `rey-molina/unslopping-ui-ux` (states, forms, access rules 35 to 46, 59 to 62, MIT), `LeoStehlik/no-slop-ui` (review checklist, MIT), and `abdiraimov-otabek/dashboard-design-skill` (chart accessibility, MIT). See repository `THIRD_PARTY_NOTICES.md`.
+Adapted from `miqdadbadjuber/anti-slop` (antislop core/antislop-human/antislop-layoutmobile rules, MIT), `rey-molina/unslopping-ui-ux` (states, forms, access rules 35 to 46, 59 to 62, MIT), `LeoStehlik/no-slop-ui` (review checklist, MIT), and `abdiraimov-otabek/dashboard-design-skill` (chart accessibility, MIT). See `THIRD_PARTY_NOTICES.md` alongside this skill.

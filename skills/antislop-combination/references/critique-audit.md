@@ -146,7 +146,7 @@ Apply relevant checks; record untested behavior separately.
 **Motion**
 
 - [ ] Hover changes are subtle (color/border/shadow) unless product domain needs more.
-- [ ] No transform/bounce/spring/scale/slide/parallax on operational controls.
+- [ ] No decorative transform, bounce, spring, scale, slide or parallax on operational controls. Only the interaction feedback in `unslop-playbook.md` rules 25 to 34 and 56 to 58 is allowed; no hover transforms on nav or cards.
 - [ ] Loading keeps layout dimensions.
 
 **Copy**
@@ -164,4 +164,4 @@ Apply relevant checks; record untested behavior separately.
 
 ---
 
-Critique protocol, severity, score bands and cognitive-load framework adapted from `pbakaus/impeccable` (`critique.md`, `critique-rubric.md`, Apache-2.0, condensed and rewritten). Review checklist and verdicts adapted from `LeoStehlik/no-slop-ui` (MIT). Dashboard critique order adapted from `abdiraimov-otabek/dashboard-design-skill` (MIT). See repository `THIRD_PARTY_NOTICES.md`.
+Critique protocol, severity, score bands and cognitive-load framework adapted from `pbakaus/impeccable` (`critique.md`, `critique-rubric.md`, Apache-2.0, condensed and rewritten). Review checklist and verdicts adapted from `LeoStehlik/no-slop-ui` (MIT). Dashboard critique order adapted from `abdiraimov-otabek/dashboard-design-skill` (MIT). See `THIRD_PARTY_NOTICES.md` alongside this skill.

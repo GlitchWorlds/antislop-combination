@@ -80,7 +80,7 @@ Motion is allowed when it answers a question: where did this come from, where di
 | 57 | Direction has meaning | If steps or pages slide, forward goes left and back goes right (mirrored for right-to-left). |
 | 58 | Dragged items snap | Near a valid spot, the item settles into it, and the spot is visible before release. |
 
-Limits: 150 to 300 ms, once, never blocking input. Prefer `transform` and `opacity`. Ease out: start fast, end slow. Turn it off under `prefers-reduced-motion`.
+Limits: 100 to 300 ms for controls, once, never blocking input. Prefer `transform` and `opacity`. Ease out: start fast, end slow. Turn it off under `prefers-reduced-motion`. Dashboard data transitions (number roll, chart morph, one-shot row tint) follow `dashboard.md`.
 
 **Skip by default on operational screens**: text that decodes letter by letter, rolling digits on load, staggered entrances, theme wipes, stretchy scrolling, 3D carousels, bounce or spring overshoot. They suit a launch page, not a screen someone uses every day.
 
@@ -152,7 +152,7 @@ Use these only where the product and brief leave a choice open. Existing tokens,
 - **Typography**: clear hierarchy, 14 to 16px body, system UI or a single sans-serif chosen for the product. No mixed serif/sans.
 - **Spacing**: 4 / 8 / 12 / 16 / 24 / 32px scale. Consistent. No random gaps.
 - **Borders**: 1px solid, subtle color. No thick decorative borders, no gradient borders.
-- **Transitions**: 100 to 200ms ease, opacity or color only for standard controls. No bounce. Motion that explains a state change follows the rules above.
+- **Transitions**: 100 to 200ms ease for hover, focus and selection color or opacity on standard controls; menus, popovers and panels up to 300ms. No bounce. Deliberate press and sliding-selection feedback follows rules 26, 27 and 56 and the limits above.
 - **Inputs**: solid border, simple focus ring, labels above fields.
 - **Icons**: 16 to 20px, monochrome or subtle color, no decorative backgrounds, one set, one stroke.
 
@@ -186,4 +186,4 @@ The landing-page patterns have app-side equivalents. These are what agents reach
 
 ---
 
-Rule set 1 to 66 and mistakes adapted from `rey-molina/unslopping-ui-ux` (MIT). Operational defaults and review posture adapted from `LeoStehlik/no-slop-ui` (MIT). App and dashboard tells adapted from `miqdadbadjuber/anti-slop` (`antislop-ui`, MIT). See the repository `THIRD_PARTY_NOTICES.md`.
+Rule set 1 to 66 and mistakes adapted from `rey-molina/unslopping-ui-ux` (MIT). Operational defaults and review posture adapted from `LeoStehlik/no-slop-ui` (MIT). App and dashboard tells adapted from `miqdadbadjuber/anti-slop` (`antislop-ui`, MIT). See `THIRD_PARTY_NOTICES.md` alongside this skill.

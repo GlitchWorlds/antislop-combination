@@ -191,4 +191,4 @@ If an item genuinely cannot be verified, write `NOT VERIFIED: <reason>` instead 
 
 ---
 
-Verification procedures, known totals, words audit, salience test, screenshot protocol, consistency checks and smell list adapted from `abdiraimov-otabek/dashboard-design-skill` (`qa.md` and `layout.md`, MIT); click-through and hard-gate evidence adapted from `miqdadbadjuber/anti-slop` (MIT); PASS/REVISE/ESCALATE verdicts from `LeoStehlik/no-slop-ui` (MIT). See repository `THIRD_PARTY_NOTICES.md`.
+Verification procedures, known totals, words audit, salience test, screenshot protocol, consistency checks and smell list adapted from `abdiraimov-otabek/dashboard-design-skill` (`qa.md` and `layout.md`, MIT); click-through and hard-gate evidence adapted from `miqdadbadjuber/anti-slop` (MIT); PASS/REVISE/ESCALATE verdicts from `LeoStehlik/no-slop-ui` (MIT). See `THIRD_PARTY_NOTICES.md` alongside this skill.
